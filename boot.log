@@ -1,0 +1,37 @@
+
+
+U-Boot 2024.10 (Dec 14 2026 - 12:53:46 -0900)
+
+DRAM:  960 MiB
+RPI 4 Model B (0xb03115)
+Core:  173 devices, 14 uclasses, devicetree: board
+MMC:   mmc@7e300000: 0, mmc@7e340000: 1
+Loading Environment from FAT... MMC: no card present
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+[?25h
+starting USB...
+Bus usb@7e980000: USB DWC2
+scanning bus usb@7e980000 for devices... 1 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot:  2  1  0 
+7[r[999;999H[6n8MMC: no card present
+MMC: no card present
+No EFI system partition
+No EFI system partition
+Failed to persist EFI variables
+Missing RNG device for EFI_RNG_PROTOCOL
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+No ethernet found.
+No ethernet found.
+U-Boot>
